@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+.container {
+    margin: 1rem;
+    font-family: monospace;
+    padding: 1rem;
+    border: 3px solid #000000;
+    text-align: center;
+    background: #5a5656;
+}
+#introduction {
+    p {
+        font-size: 1.5rem;
+        align-self: center;
+        min-width: 10%;
+        max-width: 90%;
+    }
+}
+h1 {
+    font-size: 3rem;
+}
