@@ -1,15 +1,19 @@
 <div class="container" id="introduction">
+
     <article>
         <h1>About me</h1>
-        <p>
-            Coffee & Chocolate are my addiction. Tech connoseiur. Crafty Improvisation is my Modus Operandi.
-        </p>
+        <p>Coffee & Chocolate are my addiction. Tech connoseiur. Crafty Improvisation is my Modus Operandi.</p><br>
+        <a id="google-skills-profile" href="https://www.skills.google/public_profiles/934964c4-2705-4a1c-86c8-d2b802f08410" target="_blank" rel="noopener noreferrer">Google Skills profile</a>
+        <a id="linkedin-profile" href="https://www.linkedin.com/in/angelelandgrave/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
     </article>
 </div>
 <div class="container" id="certifcations">
     <article>
         <h1>Badges</h1>
+
         <p>Here go my Achievments & Certifications. Compile LOgos/icons and add them to /public directory.</p>
+        <img src="/static/badges.png" alt="placeholder">
+        
     </article>
 </div>
 <div class="container" id="skills">
