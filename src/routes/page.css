@@ -9,6 +9,14 @@
 	background: linear-gradient(to bottom, #9623de, #000000);
     border-radius: 10px;
 }
+.badge {
+	min-width: 25px;
+	min-height: 25px;
+	max-width:250px;
+	max-height:250px;
+	border: #ffffff 2px solid;
+	border-radius: 5px;
+}
 h1 {
 	font-size: 3rem;
 }
